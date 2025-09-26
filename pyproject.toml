@@ -1,0 +1,21 @@
+[project]
+name = "logseq2obsidian-flow"
+version = "0.0.1"
+description = ""
+authors = [
+    {name = "TaoZeyu",email = "i@taozeyu.com"}
+]
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "logseq2obsidian (>=0.0.1,<0.0.2)"
+]
+
+[tool.poetry]
+package-mode = false
+packages = [{include = "logseq2obsidian", from = "src"}]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
